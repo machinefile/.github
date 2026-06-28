@@ -2,7 +2,7 @@ Machinefile
 -----------
 
 > [!Note]
-> Now part of the [Ducttape organization](https://github.com/ducttape-infra).
+> Now part of [Ducttape infra tools](https://github.com/ducttape-infra).
 
 A simple executor that allows you to run `Dockerfile`/`Containerfile` commands directly on a local or remote host. This can be used with [`packer`](https://github.com/hashicorp/packer) or [`macadam`](https://github.com/crc-org/macadam) to create Virtual Machines based on a shared containerfile.
 
